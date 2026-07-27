@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Changsin Australia</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        html,
+        body {
+            width: 100%;
+            min-height: 100%;
+            margin: 0;
+        }
+
+        body {
+            min-height: 100vh;
+            min-height: 100svh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #fff;
+        }
+
+        .hero {
+            width: 100%;
+            min-height: 100vh;
+            min-height: 100svh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 12px;
+        }
+
+        .hero img {
+            display: block;
+            width: 100%;
+            height: auto;
+            max-height: calc(100svh - 24px);
+            object-fit: contain;
+        }
+
+        @media (min-width: 769px) {
+            body {
+                background: #000;
+            }
+
+            .hero {
+                padding: 0;
+            }
+
+            .hero img {
+                width: 100%;
+                height: 100vh;
+                height: 100svh;
+                max-height: none;
+                object-fit: cover;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+<main class="hero">
+    <img src="coming-soon.png" alt="Changsin">
+</main>
+
+</body>
+</html>

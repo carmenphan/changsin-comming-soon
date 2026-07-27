@@ -1,0 +1,6 @@
+# Local development certificates and private keys
+/certs/
+
+# ACME HTTP-01 tokens are temporary
+/certbot/www/*
+!/certbot/www/.gitkeep
